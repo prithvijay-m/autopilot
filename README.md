@@ -115,7 +115,7 @@ If you also keep a personal `~/.claude/skills/autopilot`, or hooks in `~/.claude
 
 ### Prerequisites
 
-- **Node.js 22+** for the plugin's scripts (`engines` in `package.json` says `>=22`). rea, which only `/recon` uses, is stricter: the pinned `rea-agents@6.8.0` needs Node 22.23.4+, 24.22.1+ or 26.12.1+.
+- **Node.js 22+** for the plugin's scripts (`engines` in `package.json` says `>=22`). rea, which only `/recon` uses, is stricter: the pinned `rea-agents@7.0.0` needs Node 22.23.4+, 24.22.1+ or 26.12.1+.
 - **git**, and **gh** authenticated if you want `/autopilot` to open pull requests.
 - Optional: **codex** (a second-model-family peer reviewer), **tmux** (terminal-app QA), a browser (web-app QA).
 
@@ -132,7 +132,7 @@ A skill name in the plugin's prompts is shorthand. The agent calls the Skill too
 - Reverse engineering: `reverse-engineer-anything`.
 - Cheaper context on existing codebases: **graphify** — `npm i -g graphifyy` (or `uv tool install graphifyy`).
 - UI and charts: **refero-design**, **dataviz**.
-- Reverse engineering: **rea** — `npx skills add morluto/rea --skill reverse-engineer-anything`, then `npx -y rea-agents@6.8.0 setup` to register its MCP server, plus **Ghidra** for native binaries.
+- Reverse engineering: **rea** — `npx skills add morluto/rea --skill reverse-engineer-anything`, then `npx -y rea-agents@7.0.0 setup` to register its MCP server, plus **Ghidra** for native binaries.
 
 Where a companion is missing, the plugin still runs the parts it can and reports the rest as blocked rather than faking it.
 
